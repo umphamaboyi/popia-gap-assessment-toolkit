@@ -16,4 +16,5 @@ A score below 40 percent indicates significant risk. Immediate remediation is re
 
 Critical Controls:
 The following controls are foundational. 
+
 A score of zero on any of these should be treated as urgent: Control 1.1 (Information Officer appointed), Control 1.2 (Information Officer registered), Control 1.5 (processing register exists), Control 6.1 (PAIA manual exists), Control 7.4 (breach response plan exists), and Control 8.1 (DSAR procedure exists).
